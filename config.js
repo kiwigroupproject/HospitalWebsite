@@ -8,8 +8,8 @@ window.HOSPITAL = {
   website: "[https://www.example.in]",          // full web address, no slash at the end
   mapLink: "[Google Maps link]",                // Google Maps > Share > Copy link
 
-  phone:    "[Phone number]",                   // e.g. "+91 98765 43210"
-  whatsapp: "[WhatsApp number]",                // e.g. "+91 98765 43210"
+  phone:    "+91 94053 84156",
+  whatsapp: "+91 94053 84156",
   email:    "[Email address]",
 
   // true = you treat emergencies, false = you do not, null = not decided yet

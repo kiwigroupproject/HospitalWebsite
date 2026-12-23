@@ -157,7 +157,7 @@ img,svg{display:block;max-width:100%}
   .say,.dept .say{max-width:40rem}
   .dept .wrap{padding-bottom:4rem}
   .hero[data-mode] .wrap{padding-bottom:3.5rem}
-  .hero[data-mode] .pause{top:min(90vw,31rem);bottom:auto}
+  .hero[data-mode] .pause{top:calc(min(90vw,31rem) - 1.4rem);bottom:auto}
   .spot{font-size:min(1rem,17px)}
   .spot.l span{right:2.9rem}.spot.r span{left:4.6rem;white-space:normal;width:6.4em;line-height:1.15}.spot::before{width:1.9rem}.spot.r span{left:2.9rem}
 }
@@ -383,6 +383,75 @@ details p{padding-bottom:.8rem}
 .foot li a:hover{text-decoration:underline}
 .foot .end{margin:3rem 0 0;padding-top:1.4rem;border-top:1px solid #ffffff2e;max-width:none;color:#c4d6d6}
 @media(max-width:52rem){.foot .g{grid-template-columns:1fr}}
+
+/* phones and tablets */
+.brand{min-height:44px}
+@media(max-width:62em){
+  .facts4 a,.ways a{display:inline-flex;align-items:center;min-height:44px}
+  .facts4 a{margin-block:-.3rem}.ways>div{padding-block:.55rem}
+}
+@media(min-width:40rem) and (max-width:58rem){
+  /* tablets and sideways phones: picture beside the text instead of filling the screen */
+  .treat{grid-template-columns:minmax(0,17rem) 1fr;gap:1.5rem 2rem}
+  .profile{grid-template-columns:minmax(0,15rem) 1fr;gap:1.5rem 2rem}
+  .book{grid-template-columns:1.25fr 1fr;gap:2rem}
+  .foot .g{grid-template-columns:1.5fr 1fr 1.2fr;gap:2rem}
+  .foot .big{font-size:1.7rem}
+}
+@media(max-width:34rem){
+  /* upright phones: the message and both buttons fit the first screen */
+  .hero .wrap{padding-top:clamp(17rem,43svh,96vw)}
+  .hero .scene3d,.dept .scene3d{height:clamp(17rem,43svh,96vw)}
+  .hero[data-mode] .pause{top:calc(clamp(17rem,43svh,96vw) - 3rem)}
+  .hero .scene3d canvas{-webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
+  .hero[data-mode] h1{font-size:min(2.15rem,9.2vw);line-height:1.04}
+  [lang=mr] .hero[data-mode] h1{font-size:min(1.9rem,8.2vw);line-height:1.28}
+  .say h1{margin-bottom:.8rem}
+  .say .lead{font-size:1.12rem}
+  .hero[data-mode] .say{display:flex;flex-direction:column}
+  .hero[data-mode] .say .lead{margin-bottom:1.1rem}
+  .hero[data-mode] .acts{order:1;gap:.5rem;margin-bottom:1.6rem}
+  .hero[data-mode] .choices{order:2;margin:0}
+  .hero[data-mode] .acts .btn{flex:1 1 auto;padding-inline:.65rem;font-size:.95rem;gap:.4rem}.hero[data-mode] .acts svg{width:1.15rem}
+  .hero[data-mode] .wrap{padding-bottom:1.8rem}
+  .dept .wrap{padding-top:calc(clamp(17rem,43svh,96vw) + 1rem)}
+  .facts4{grid-template-columns:1fr 1fr}
+  .facts4>div{padding:.9rem 1rem}
+  .facts4>div:nth-child(1){border-right:1px solid var(--rule)}
+  .facts4>div:nth-child(3){border:0}
+  .facts4 dd{font-size:1.08rem}
+  .facts4 a{white-space:nowrap}
+}
+@media(max-width:34rem){.calls li{font-size:min(.85rem,4.2vw)}}
+@media(max-width:21rem){.facts4{grid-template-columns:1fr}.facts4>div{border-right:0!important}}
+@media(min-width:35em) and (max-width:62em) and (max-height:32em){
+  /* sideways phones: words on the left, picture on the right */
+  :root{--bar:3.4rem}
+  .top .wrap{min-height:var(--bar)}.chips{top:var(--bar)}
+  .hero .wrap,.hero[data-mode] .wrap,.dept .wrap{padding-block:1.2rem;min-height:calc(100svh - var(--bar))}
+  .hero .scene3d,.dept .scene3d{inset:0 0 auto 52%;height:calc(100svh - var(--bar))}
+  .hero .scene3d canvas{-webkit-mask:none;mask:none}
+  .hero::before{inset:-20% -10% -20% 35%}.hero::after{inset:0 0 0 30%}
+  .hero .say,.dept .say{max-width:47%}
+  .hero[data-mode] h1{font-size:min(2rem,4.3vw);margin-bottom:.6rem;line-height:1.08}
+  [lang=mr] .hero[data-mode] h1{font-size:min(1.8rem,3.7vw);line-height:1.28}
+  .dept h1{font-size:2.3rem;margin-bottom:.7rem}
+  .say .lead{font-size:1.05rem;margin-bottom:.8rem}
+  .hero[data-mode] .choices{margin:.7rem 0 .9rem;gap:1rem}
+  .hero[data-mode] .choice p{display:none}
+  .choice button{font-size:1.15rem;padding:.5rem 0 .2rem;min-height:44px}
+  .hero[data-mode] .acts{gap:.6rem}.hero .btn{min-height:2.75rem;padding-inline:.85rem;font-size:.95rem}
+  .hero[data-mode] .pause{top:calc(100svh - var(--bar) - 3rem)}
+  .facts4{grid-template-columns:1fr 1.25fr 1.15fr .7fr}
+  .facts4>div{padding:.9rem 1rem}.facts4 dd{font-size:1.05rem}.facts4 a{white-space:nowrap}
+  .over{padding-bottom:1.2rem}
+  .cmp{aspect-ratio:auto;height:calc(100svh - var(--bar) - 4rem)}
+  .bar{display:none}.foot{padding-bottom:2.5rem!important}
+  .top .btn{display:none;min-height:44px;padding-inline:1rem;font-size:.95rem}.top .wrap{column-gap:.7rem}.brand{font-size:min(1.15rem,2.25vw);white-space:nowrap}.brand svg{width:2.2rem}
+  .hero[data-mode] .say{display:flex;flex-direction:column}.hero[data-mode] .acts{order:1;margin-top:.3rem}.hero[data-mode] .choices{order:2;margin:.9rem 0 0}
+  .dept .pause{top:.2rem;bottom:auto}
+}
+@media(min-width:40.01em) and (max-width:62em) and (max-height:32em){html:not(.text-lg,.text-xl) .top .btn{display:inline-flex}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.top,.bar,.review,.scene3d,.chips{display:none}}

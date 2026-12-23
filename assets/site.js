@@ -35,7 +35,13 @@
     map: function () { return /^https:\/\//.test(H.mapLink || "") ? H.mapLink : ""; }
   };
   all("[data-link]").forEach(function (a) {
-    var u = makers[a.dataset.link](); if (u) a.href = u;
+    var u = makers[a.dataset.link](); if (!u) return;
+    a.href = u;
+    // WhatsApp opens beside the site, with a short greeting ready to send
+    if (a.dataset.link === "wa") {
+      a.href += "?text=" + encodeURIComponent(langOf(a) === "mr" ? "नमस्कार, मी तुमच्या वेबसाइटवरून संपर्क करत आहे." : "Hello, I am contacting you from your website.");
+      a.target = "_blank"; a.rel = "noopener";
+    }
   });
 
   all("[data-hours]").forEach(function (t) {

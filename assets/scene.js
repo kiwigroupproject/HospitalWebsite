@@ -147,7 +147,7 @@
       }) };
     });
     function scale() {
-      var asp = W / H, room = sets.length && W < 620 ? .74 : 1;
+      var asp = W / H, room = !sets.length || W >= 620 ? 1 : W < 340 ? .64 : .74;
       return { asp: asp, body: .83 * big * Math.min(1, asp / (.72 * big)), eye: .86 * eye * Math.min(1, asp / .92) * room };
     }
     function spin(p, r, f) {
