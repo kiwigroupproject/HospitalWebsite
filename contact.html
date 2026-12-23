@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact and appointments | Yashoda Multi-Specialty Hospital</title>
+<meta name="description" content="Call, message or request an appointment. Address, map and OPD timings.">
+<meta name="theme-color" content="#04272b">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-file="contact.html">
+<div class=" page" lang="en" data-lang="en"><svg class="defs" width="0" height="0" aria-hidden="true"><defs>
+<linearGradient id="g-tis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9d85"/><stop offset="1" stop-color="#b8433c"/></linearGradient>
+<linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b48c"/><stop offset="1" stop-color="#c98a63"/></linearGradient>
+<linearGradient id="g-fat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0a1"/><stop offset="1" stop-color="#eebb66"/></linearGradient>
+<radialGradient id="g-amb" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ffe9b0"/><stop offset=".45" stop-color="#f7b24e"/><stop offset="1" stop-color="#a85a16"/></radialGradient>
+<radialGradient id="g-ball" cx=".32" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#cfdcf5"/><stop offset="1" stop-color="#5f74b8"/></radialGradient>
+<radialGradient id="g-iris"><stop offset=".34" stop-color="#ffdf94"/><stop offset=".55" stop-color="#d98a35"/><stop offset=".86" stop-color="#7c3d14"/><stop offset="1" stop-color="#2a1208"/></radialGradient>
+<radialGradient id="g-ret"><stop offset="0" stop-color="#ff9a4d"/><stop offset=".7" stop-color="#d9551f"/><stop offset="1" stop-color="#7a210b"/></radialGradient>
+<radialGradient id="g-hot"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".85"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="g-lamp"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset="1" stop-color="#f7b24e" stop-opacity="0"/></radialGradient>
+<radialGradient id="g-lens" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9fc4ff"/></radialGradient>
+<radialGradient id="g-cloud"><stop offset="0" stop-color="#fff7dd"/><stop offset=".6" stop-color="#e3cf9b"/><stop offset="1" stop-color="#a89262"/></radialGradient>
+<filter id="g-b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs></svg>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top on-dark"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 58 34" aria-hidden="true"><path d="M2 17C14 1 44 1 56 17C44 33 14 33 2 17Z" fill="none" stroke="#fff" stroke-width="3"/><circle cx="29" cy="17" r="8.500" fill="#f7b24e"/><path d="M11 5l5 8M22 0l2 7M36 0l-2 7M47 5l-5 8" stroke="#7fe0d2" stroke-width="3" stroke-linecap="round"/></svg><span><span data-c="name"></span></span></a>
+<nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="general-surgery.html">General surgery</a><a href="eye-care.html">Eye care</a><a href="doctors.html">Doctors</a><a href="patient-info.html">Patient information</a><a href="contact.html" aria-current=page>Contact</a></nav>
+<div class="tools" role="group" aria-label="Text size and language"><button type="button" class="size" data-names="Normal text,Larger text,Largest text"><span aria-hidden="true">A<sup>+</sup></span></button><a class="lang" href="mr/contact.html" lang="mr" hreflang="mr">मराठी</a></div>
+<a class="btn key" href="contact.html#book">Book appointment</a>
+<button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button></div></header>
+<main id="main" tabindex="-1">
+<section class="page-head on-dark"><div class="wrap"><h1>Contact and appointments</h1><p class="lead">Call, message or fill in the form. Your booking is confirmed only when the hospital replies.</p></div></section>
+<div class="band"><div class="wrap book"><section id="book"><h2>Ask for an appointment</h2>
+<form class="appt" novalidate>
+<div class="f"><label for="name">Patient’s name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err" data-err="name"></p></div>
+<div class="f"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-err"><p class="err" id="phone-err" data-err="phone"></p></div>
+<fieldset class="f" aria-describedby="doctor-err"><legend>Which doctor?</legend><div class="pick">
+<label><input type="radio" id="doctor-1" name="doctor" value="surgeon">General surgeon</label><label><input type="radio" id="doctor-2" name="doctor" value="eye">Eye doctor</label><label><input type="radio" id="doctor-3" name="doctor" value="unsure">Not sure</label></div><p class="err" id="doctor-err" data-err="doctor"></p></fieldset>
+<div class="pair"><div class="f"><label for="date">Preferred date</label><input id="date" name="date" type="date" required aria-describedby="date-err"><p class="err" id="date-err" data-err="date"></p></div>
+<div class="f"><label for="time">Preferred time</label><select id="time" name="time" required aria-describedby="time-err"><option value="">Choose</option><option value="m">Morning</option><option value="a">Afternoon</option><option value="e">Evening</option></select><p class="err" id="time-err" data-err="time"></p></div></div>
+<div class="f"><label for="reason">Short reason (optional)</label><textarea id="reason" name="reason" maxlength="300" aria-describedby="reason-help"></textarea><p class="note" id="reason-help">A few words are enough. Leave out private details.</p><p class="err" id="reason-err" data-err="reason"></p></div>
+<div class="f"><label class="agree"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err"><span>The hospital may use these details to contact me about this appointment.</span></label><p class="err" id="consent-err" data-err="consent"></p><p class="note"><a href="privacy.html">Read the privacy policy</a></p></div>
+<button class="btn" type="submit">Continue on WhatsApp</button></form>
+<div class="done" tabindex="-1" role="status" hidden><h3>Your message is ready. Send it on WhatsApp.</h3><pre></pre><p>Nothing has been sent yet. Press send in WhatsApp, then wait for the hospital to reply with a confirmed time.</p><a class="btn" data-send target="_blank" rel="noopener" href="#book">Open WhatsApp</a><p data-nowa><span class="gap">WhatsApp opens here once the hospital’s number is added</span></p></div></section>
+<aside id="ways"><h2>Reach us directly</h2><div class="ways">
+<div><b>Phone</b><a data-link="tel" href="#ways"><span data-c="phone"></span></a></div><div><b>WhatsApp</b><a data-link="wa" href="#ways"><span data-c="whatsapp"></span></a></div><div><b>Email</b><a data-link="mail" href="#ways"><span data-c="email"></span></a></div><div><b>Address</b><strong><span data-c="address"></span></strong></div><div><b>Map</b><a data-link="map" href="#ways">Open in Google Maps</a></div></div><br><table class="hours" data-hours><caption class="note" style="text-align:left">OPD (outpatient) timings</caption></table></aside></div></div><section class="alert"><div class="wrap"><div><h2>Do not wait for an appointment</h2>
+<p data-emergency="null">Call 112 or go to the nearest emergency hospital. <span class="gap">Confirm whether this hospital treats emergencies</span></p>
+<p data-emergency="false" hidden>This hospital does not treat emergencies. Call 112 or go to the nearest emergency hospital.</p>
+<p data-emergency="true" hidden>Call our emergency number, or call 112 for an ambulance: <a data-link="sos" href="contact.html#ways"><strong><span data-c="emergency.phone"></span></strong></a></p></div>
+<ul><li>Heavy bleeding, or a serious injury</li><li>Severe belly pain, or belly pain with fever or vomiting</li><li>A hernia that is hard, painful and will not go back in</li><li>Sudden loss of sight</li><li>An injury to the eye, or a chemical splash: rinse with clean water first, and keep rinsing</li><li>Severe eye pain with redness or vomiting</li></ul></div></section>
+</main>
+<section class="cta on-dark"><div class="wrap"><h2>Not sure which doctor you need?</h2><p class="lead">Tell us the problem in a few words. The staff will guide you to the right one.</p><div class="acts"><a class="btn key" href="contact.html#book" data-doctor="unsure">Book appointment</a><a class="btn line" data-link="wa" href="contact.html#ways"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 20.500l1.300-4.300A8.500 8.500 0 1 1 8 19.300z"/><path d="M8.500 10h7M8.500 13.500h4.500" stroke-linecap="round"/></svg>WhatsApp</a></div></div></section>
+<footer class="foot on-dark"><div class="wrap"><div class="g">
+<div><p class="big"><span data-c="name"></span></p><p><span data-c="address"></span></p><p><a data-link="map" href="contact.html#ways">Get directions</a></p></div>
+<div><h2>Pages</h2><ul><li><a href="general-surgery.html">General surgery</a></li><li><a href="eye-care.html">Eye care</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="patient-info.html">Patient information</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h2>Contact</h2><ul><li><a data-link="tel" href="contact.html#ways"><span data-c="phone"></span></a></li><li><a data-link="wa" href="contact.html#ways">WhatsApp <span data-c="whatsapp"></span></a></li><li><a data-link="mail" href="contact.html#ways"><span data-c="email"></span></a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="disclaimer.html">Medical disclaimer</a></li></ul></div></div>
+<p class="end">This website gives general information. It does not replace a consultation with a doctor. In an emergency, call 112.</p></div></footer>
+<nav class="bar on-dark" aria-label="Quick contact"><a data-link="tel" href="contact.html#ways"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 2.5 9.8 3l1.4 4.6-2.2 1.9a13 13 0 0 0 5.500 5.500l1.900-2.200 4.600 1.400.5 3.200c0 2-1.600 3.600-3.600 3.600C9.500 21 3 14.500 3 6.100c0-2 1.600-3.600 3.600-3.600z"/></svg>Call</a><a data-link="wa" href="contact.html#ways"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 20.500l1.300-4.300A8.500 8.500 0 1 1 8 19.300z"/><path d="M8.500 10h7M8.500 13.500h4.500" stroke-linecap="round"/></svg>WhatsApp</a><a class="key" href="contact.html#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v5M16 3v5"/></svg>Book</a></nav>
+</div>
+<script src="config.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/scene.js"></script>
+</body>
+</html>
