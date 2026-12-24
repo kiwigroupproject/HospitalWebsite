@@ -5,7 +5,7 @@ window.HOSPITAL = {
   name:    { en: "Yashoda Multi-Specialty Hospital", mr: "यशोदा मल्टी-स्पेशालिटी हॉस्पिटल" },
   address: { en: "[Street, area, city, PIN code]", mr: "[रस्ता, परिसर, शहर, पिन कोड]" },
   city:    { en: "[City]", mr: "[शहर]" },
-  website: "[https://www.example.in]",          // full web address, no slash at the end
+  website: "https://kiwigroupproject.github.io/HospitalWebsite",  // full web address, no slash at the end (preview link; change to the real domain at launch)
   mapLink: "[Google Maps link]",                // Google Maps > Share > Copy link
 
   phone:    "+91 94053 84156",
