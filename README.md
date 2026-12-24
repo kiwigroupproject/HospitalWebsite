@@ -16,7 +16,7 @@ Dashed boxes on the site mark what is still missing.
 - Insurance and schemes, payment methods, consultation fee, walk-in policy
 - Privacy contact and policy date
 
-The hospital name is also in the `<title>` line of each page, so that search engines see it.
+The hospital name is also in the title line of each page, so that search engines see it.
 If the name changes, change it there too.
 
 ## The moving parts
